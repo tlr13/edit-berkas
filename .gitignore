@@ -1,0 +1,41 @@
+# Secrets & environment variables (allow safe templates only)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Private keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Credentials & auth config files
+*credentials*.json
+*service-account*.json
+.npmrc
+.pypirc
+.netrc
+
+# Local raw reference files (sync large PDFs/Office docs to Google Drive instead)
+context-local/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Common dependency, virtual environment & build outputs
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
